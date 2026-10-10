@@ -1,0 +1,4 @@
+- Only nine materials are loaded, so some items are marked partial.
+- Rarity is only known for some items (A to Bl).
+- Wiki pages are dated April to October 2026, so numbers can lag behind the game.
+- Tracker data is stored in your browser only and is not synced between devices.
