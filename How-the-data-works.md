@@ -1,5 +1,3 @@
-How the data works
-
 Everything lives in one file, index.html.
 
 Source
